@@ -1,5 +1,5 @@
-# Program 3: A* Search
-# (report title: "A* Search for the 8-Puzzle"; the code runs on a user-entered weighted graph)
+# Program 3 (b): A* Search on a user-entered weighted graph
+# (printed under "A* Search for the 8-Puzzle" in the lab record, with its own output screenshot)
 # Yathin Dakshiraju (1BF24CS336) - Artificial Intelligence (23CS5PCAIN), BMSCE
 
 import heapq

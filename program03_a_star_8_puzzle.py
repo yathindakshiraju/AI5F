@@ -1,6 +1,6 @@
-# Program 2 (a): 8-Puzzle (report section "8-Puzzle Using Depth-First Search (DFS)")
-# Note: the submitted code searches with a priority queue ordered by
-#       g + Manhattan distance (see README, "Notes on the lab record").
+# Program 3: A* Search for the 8-Puzzle (heuristic: Manhattan distance, f = g + h)
+# In the lab record this code is printed in the "8-Puzzle Using DFS" section; it is the
+# algorithm on Program 3's observation page ("A* Manhattan Algorithm"). See README.
 # Yathin Dakshiraju (1BF24CS336) - Artificial Intelligence (23CS5PCAIN), BMSCE
 
 import heapq

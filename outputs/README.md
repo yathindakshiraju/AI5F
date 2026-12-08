@@ -2,7 +2,9 @@
 
 **Yathin Dakshiraju - 1BF24CS336 - Artificial Intelligence (23CS5PCAIN)**
 
-For each program, this page shows the output screenshot from my lab record and a text transcription of that screenshot, including the inputs typed at each prompt. Program 8 is the one exception: the record has no usable screenshot for it, so its output was **generated** by running the program and is labelled that way.
+For each program, this page shows the output screenshot from my lab record and a text transcription of that screenshot, including the inputs typed at each prompt.
+
+**Program 8 is the one exception.** Its screenshot in the record belongs to a different program, so its output was **reproduced** by running the program, and it is labelled that way on this page and inside the image.
 
 [← Back to README](../README.md)
 
@@ -140,11 +142,34 @@ Marked Room C as clean.
 Stop. All rooms are clean.
 ```
 
-## Program 2 (a) — 8-Puzzle
+## Program 2 — 8-Puzzle Using Iterative Deepening DFS (IDDFS)
 
-**Source:** lab record screenshot
+**Source:** lab record screenshot. The program searches a graph that the user enters, as in the record.
 
-![Program 2 (a) output](program02a_output.jpg)
+![Program 2 output](program02_output.jpg)
+
+```text
+Enter number of nodes: 4
+Enter node name: A
+Enter neighbors of A separated by spaces: B C
+Enter node name: B
+Enter neighbors of B separated by spaces: D
+Enter node name: C
+Enter neighbors of C separated by spaces: D
+Enter node name: D
+Enter neighbors of D separated by spaces:
+Enter start node: A
+Enter goal node: D
+Enter maximum depth: 3
+Path found: ['A', 'B', 'D']
+Depth: 2
+```
+
+## Program 3 — A* Search for the 8-Puzzle
+
+**Source:** lab record screenshot. In the record, this screenshot is printed with the code in the "8-Puzzle Using DFS" section.
+
+![Program 3 output](program03_output.jpg)
 
 ```text
 Enter start state (9 numbers, use 0 for blank):  1 2 3 4 0 6 7 5 8
@@ -169,34 +194,11 @@ Step 2
 Total moves: 2
 ```
 
-## Program 2 — 8-Puzzle Using Iterative Deepening DFS (IDDFS)
+## Program 3 (b) — A* Search on a weighted graph
 
-**Source:** lab record screenshot
+**Source:** lab record screenshot, printed under Program 3 in the record
 
-![Program 2 output](program02_output.jpg)
-
-```text
-Enter number of nodes: 4
-Enter node name: A
-Enter neighbors of A separated by spaces: B C
-Enter node name: B
-Enter neighbors of B separated by spaces: D
-Enter node name: C
-Enter neighbors of C separated by spaces: D
-Enter node name: D
-Enter neighbors of D separated by spaces:
-Enter start node: A
-Enter goal node: D
-Enter maximum depth: 3
-Path found: ['A', 'B', 'D']
-Depth: 2
-```
-
-## Program 3 — A* Search for the 8-Puzzle
-
-**Source:** lab record screenshot
-
-![Program 3 output](program03_output.jpg)
+![Program 3 (b) output](program03b_output.jpg)
 
 ```text
 Enter number of nodes: 6
@@ -250,7 +252,7 @@ Q . . . . . . .
 
 ## Program 5 — Simulated Annealing for 8-Queens
 
-**Source:** lab record screenshot
+**Source:** lab record screenshot. The program minimises `f(x) = x²`, as in the record.
 
 ![Program 5 output](program05_output.jpg)
 
@@ -301,7 +303,9 @@ Substitution Set: {'a': 'R', 'x': 'S'}
 
 ## Program 8 — First-Order Logic Forward Chaining
 
-**Source: generated output, NOT from the lab record.** The screenshot under Program 8 in the record shows `Optimal value: 5`, which is the output of Program 10, so it is not reproduced here. The output below comes from running `python program08_fol_forward_chaining.py` with Python 3.14.6 on 2026-12-08.
+**Source: reproduced execution output, NOT a screenshot from the lab record.** The record's screenshot under Program 8 shows `Optimal value: 5`, which is Program 10's output, so it is not used. The image below was rendered from the actual output of `python program08_fol_forward_chaining.py`, run with Python 3.14.6 on 2026-12-08. The label is part of the image.
+
+![Program 8 reproduced output](program08_output_reproduced.png)
 
 ```text
 Query proved: Robert is a criminal.
